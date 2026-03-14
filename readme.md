@@ -14,14 +14,14 @@
 ## 安装 (Installation)
 
 1. 下载主题并放到 Hexo 的 `themes` 目录下：
-\`\`\`bash
+```bash
 git clone https://github.com/your-github-username/hexo-theme-desktop.git themes/desktop
-\`\`\`
+```
 
 2. 修改 Hexo 根目录下的 `_config.yml`：
-\`\`\`yaml
+```yaml
 theme: desktop
-\`\`\`
+```
 
 ## 依赖项 (Dependencies)
 为了完美支持数学公式且实现零前端渲染的极速体验，本主题需要替换 Hexo 默认的 Markdown 引擎：
