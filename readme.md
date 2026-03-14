@@ -3,8 +3,8 @@
 A modernist, gridless, and interactive theme for Hexo.
 
 [![Hexo Version](https://img.shields.io/badge/hexo-%3E%3D%205.0.0-blue.svg)](https://hexo.io/)
-[![License](https://img.shields.io/badge/license-MIT-green.svg)](https://github.com/yourname/hexo-theme-desktop/blob/main/LICENSE)
-[![Pure JS](https://img.shields.io/badge/dependencies-Zero-orange.svg)]()
+[![License](https://img.shields.io/badge/license-MIT-green.svg)](https://github.com/FengIKUN/hexo-theme-desktop/blob/main/LICENSE)
+[![Pure JS](https://img.shields.io/badge/dependencies-Zero-orange.svg)](https://github.com/FengIKUN/hexo-theme-desktop)
 
 ![Desktop Theme Preview](./preview.png)
 
